@@ -28,5 +28,4 @@ The application uses a sidebar menu (`SideNavBar.fxml`) for navigation:
 | Item                     | Description                          | Placeholder                     |
 |--------------------------|--------------------------------------|---------------------------------|
 | Login Screen Mockup      | User authentication interface        | ![login_screen](https://github.com/user-attachments/assets/aaa40f1a-ef48-48d8-b81e-0f6e5ba3f889) |
-| Customer Registration    | Form for adding customers           | 
-![customer_registration](https://github.com/user-attachments/assets/af108777-6df3-4def-9ec5-6121e00ca358) |
+| Customer Registration    | Form for adding customers           | ![customer_registration](https://github.com/user-attachments/assets/af108777-6df3-4def-9ec5-6121e00ca358) |
